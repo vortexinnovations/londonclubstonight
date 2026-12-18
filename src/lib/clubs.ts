@@ -455,7 +455,7 @@ Upstairs is the main room, where most of the tables sit, playing open-format hip
 
 Tables start from £600 minimum spend, spent on drinks rather than charged as a fee on top, and a table covers entry for the whole group. The minimum rises with the night, the group size and the position in the room, and VIP and larger tables are arranged on request. Guestlist is by request and mixed groups are welcome: it is not a ladies-only list. Entry on the guestlist runs from free to about £50 depending on the night and arrival time, and we confirm names and the night's terms before you go.
 
-The dress code is elegant and enforced. No sportswear, running trainers, shorts, caps or fancy dress; clean minimal trainers are at the door's discretion, and black is the safe choice. Membership exists at the venue, but the details are not published, and we book tables and guestlist for non-members. Private events and corporate hire are arranged through us, with capacities, minimums and terms on request.
+The dress code is elegant and strictly checked. No sportswear, running trainers, shorts, caps or fancy dress; clean minimal trainers are at the door's discretion, and black is the safe choice. Membership exists at the venue, but the details are not published, and we book tables and guestlist for non-members. Private events and corporate hire are arranged through us, with capacities, minimums and terms on request.
 
 The address has been a nightlife name since 1954, when Al Burnett's Stork Club drew guests from Harold Macmillan to Frank Sinatra and Elizabeth Taylor, and then the Cuckoo Club held the floor for the best part of two decades. Piccadilly Circus station is two minutes away; Oxford Circus and Green Park are walkable. Rumour on Dover Street, Tape London, Maddox and Dear Darling are all a short walk if you want a second room later in the night.`,
     address: '99 Regent Street, London W1B 4EZ',
@@ -464,7 +464,7 @@ The address has been a nightlife name since 1954, when Al Burnett's Stork Club d
     musicGenres: ['Hip-Hop', 'RnB', 'House'],
     openingNights: 'Wednesday, Thursday, Friday, Saturday',
     closingTime: '4:00am',
-    dressCode: 'Elegant and enforced. No sportswear, running trainers, shorts, caps or fancy dress. Clean minimal trainers at the door\'s discretion; black is the safe choice. Over 19s only, with physical photo ID.',
+    dressCode: 'Elegant and strictly checked. No sportswear, running trainers, shorts, caps or fancy dress. Clean minimal trainers at the door\'s discretion; black is the safe choice. Over 19s only, with physical photo ID.',
     tableMinimum: '£600',
     crowd: 'Over 19s with photo ID, a year older than most London doors, and mixed groups welcome on the guestlist. Hip hop and RnB in the main room upstairs, a house crowd downstairs.',
     bestFor: 'Groups who want a table by Piccadilly Circus from £600, Wednesday to Saturday until 4am. Mixed groups on the guestlist, and anyone who wants hip hop and house under one roof.',
